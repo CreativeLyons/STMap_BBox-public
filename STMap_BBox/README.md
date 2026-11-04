@@ -1,4 +1,4 @@
-# STMap_BBox v1.2.0
+# STMap_BBox v1.2.1
 
 Nuke NDK Plugin: An upgraded STMap node that limits the output BBox to the area of the warped content.
 

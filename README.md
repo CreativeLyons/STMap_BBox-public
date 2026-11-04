@@ -35,7 +35,7 @@ If your Nuke major.minor version has no matching binary, the plugin prints a war
 
 ## Install
 
-1. Download and unzip `STMap_BBox_v1.2.0.zip` from [Releases](https://github.com/CreativeLyons/STMap_BBox-public/releases/latest).
+1. Download and unzip `STMap_BBox_v1.2.1.zip` from [Releases](https://github.com/CreativeLyons/STMap_BBox-public/releases/latest).
 
 2. Copy the `STMap_BBox` folder into your Nuke plugin path.  For example:
 
@@ -76,12 +76,11 @@ If your Nuke major.minor version has no matching binary, the plugin prints a war
 
 ## Changelog
 
-### [1.2.0] - 2026-06-25
+### [1.2.1] - 2026-06-28
 
 #### Fixed
 
-- The output bounding box no longer crops warped content under strong lens distortion, such as heavy anamorphic plates or large LensDistortion maps.
-- Bounding-box accuracy is now consistent across all supported formats, from HD up to 8K.
+- Fixed a crash (segmentation fault) that could occur when viewing or rendering the node where the output bounding box extended beyond the STMap input's image area — for example with an animated UV map, or with **Intersect** turned off. The warp now clamps its reads to the STMap's actual loaded area instead of dereferencing an unloaded image line.
 
 ## Bug reports
 
