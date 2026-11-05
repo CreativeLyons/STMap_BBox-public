@@ -6,8 +6,8 @@ Nuke NDK Plugin: An upgraded STMap node that limits the output BBox to the area 
 
 | OS | Architecture | Nuke versions |
 |----|--------------|---------------|
-| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
-| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
+| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1, 17.2 (beta), 18.0 (beta) |
+| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1, 17.2 (beta), 18.0 (beta) |
 
 Windows is not included in this release. Hoping to get some Windows support coming soon.
 

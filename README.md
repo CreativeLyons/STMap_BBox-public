@@ -24,8 +24,8 @@ This repository contains **compiled binaries only** (no source code). Licensed u
 
 | OS | Architecture | Nuke versions |
 |----|--------------|---------------|
-| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
-| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
+| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1, 17.2 (beta), 18.0 (beta) |
+| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1, 17.2 (beta), 18.0 (beta) |
 
 Windows is not included in this release. Hoping to get some Windows support coming soon.
 
@@ -81,6 +81,7 @@ If your Nuke major.minor version has no matching binary, the plugin prints a war
 #### Added
 
 - Added support for Nuke 17.1 on macOS (Apple Silicon) and Linux.
+- Added beta builds for the Nuke 17.2 and 18.0 open betas on macOS (Apple Silicon) and Linux. These were built against Beta 2 and may need a rebuild for the final releases.
 
 ## Bug reports
 

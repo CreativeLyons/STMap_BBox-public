@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Added support for Nuke 17.1 on macOS (Apple Silicon) and Linux.
+- Added beta builds for the Nuke 17.2 and 18.0 open betas on macOS (Apple Silicon) and Linux. These were built against Beta 2 and may need a rebuild for the final releases.
 
 ## [1.2.1] - 2026-06-28
 
