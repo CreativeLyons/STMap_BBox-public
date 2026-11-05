@@ -24,8 +24,8 @@ This repository contains **compiled binaries only** (no source code). Licensed u
 
 | OS | Architecture | Nuke versions |
 |----|--------------|---------------|
-| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0 |
-| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0 |
+| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
+| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
 
 Windows is not included in this release. Hoping to get some Windows support coming soon.
 
@@ -35,7 +35,7 @@ If your Nuke major.minor version has no matching binary, the plugin prints a war
 
 ## Install
 
-1. Download and unzip `STMap_BBox_v1.2.1.zip` from [Releases](https://github.com/CreativeLyons/STMap_BBox-public/releases/latest).
+1. Download and unzip `STMap_BBox_v1.3.0.zip` from [Releases](https://github.com/CreativeLyons/STMap_BBox-public/releases/latest).
 
 2. Copy the `STMap_BBox` folder into your Nuke plugin path.  For example:
 
@@ -76,11 +76,11 @@ If your Nuke major.minor version has no matching binary, the plugin prints a war
 
 ## Changelog
 
-### [1.2.1] - 2026-06-28
+### [1.3.0] - 2026-11-05
 
-#### Fixed
+#### Added
 
-- Fixed a crash (segmentation fault) that could occur when viewing or rendering the node where the output bounding box extended beyond the STMap input's image area — for example with an animated UV map, or with **Intersect** turned off. The warp now clamps its reads to the STMap's actual loaded area instead of dereferencing an unloaded image line.
+- Added support for Nuke 17.1 on macOS (Apple Silicon) and Linux.
 
 ## Bug reports
 

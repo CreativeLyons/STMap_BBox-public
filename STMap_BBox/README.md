@@ -1,4 +1,4 @@
-# STMap_BBox v1.2.1
+# STMap_BBox v1.3.0
 
 Nuke NDK Plugin: An upgraded STMap node that limits the output BBox to the area of the warped content.
 
@@ -6,8 +6,8 @@ Nuke NDK Plugin: An upgraded STMap node that limits the output BBox to the area 
 
 | OS | Architecture | Nuke versions |
 |----|--------------|---------------|
-| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0 |
-| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0 |
+| macOS | arm64 (Apple Silicon) | 14.1, 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
+| Linux | x86_64 | 15.0, 15.1, 15.2, 16.0, 16.1, 17.0, 17.1 |
 
 Windows is not included in this release. Hoping to get some Windows support coming soon.
 
